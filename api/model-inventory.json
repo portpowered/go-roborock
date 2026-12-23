@@ -9163,7 +9163,7 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 74,
+          "line": 86,
           "symbol": "github.com/portpowered/go-roborock/internal/protocol.RPCGetRoomMapping"
         }
       ]
@@ -16950,12 +16950,12 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 121,
+          "line": 133,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.MapsV1RoomMappingPair"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 145,
+          "line": 157,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.MapsV1RoomMappingPair"
         }
       ]
@@ -16991,7 +16991,7 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 128,
+          "line": 140,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.MapsV1RoomMappings"
         }
       ]
@@ -17033,7 +17033,7 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 112,
+          "line": 124,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.MapsV1RoomsResult"
         }
       ]
@@ -17177,7 +17177,7 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 74,
+          "line": 86,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.NoParameters"
         },
         {
@@ -18467,7 +18467,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 74,
+          "line": 86,
           "symbol": "github.com/portpowered/go-roborock/pkg/dependencymodels.RPCMethod"
         },
         {
@@ -22661,12 +22661,12 @@
         },
         {
           "file": "pkg/roborock/interface.go",
-          "line": 79,
+          "line": 80,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.CommandAcknowledgement"
         },
         {
           "file": "pkg/roborock/interface.go",
-          "line": 80,
+          "line": 81,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.CommandAcknowledgement"
         },
         {
@@ -23167,7 +23167,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 249,
+          "line": 261,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.Device"
         }
       ]
@@ -23218,7 +23218,7 @@
         },
         {
           "file": "pkg/roborock/interface.go",
-          "line": 81,
+          "line": 82,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.DeviceCapabilities"
         }
       ]
@@ -27678,12 +27678,22 @@
         },
         {
           "file": "pkg/roborock/interface.go",
-          "line": 81,
+          "line": 79,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.EmptyRequest"
+        },
+        {
+          "file": "pkg/roborock/interface.go",
+          "line": 82,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.EmptyRequest"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 21,
+          "line": 22,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.EmptyRequest"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 29,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.EmptyRequest"
         },
         {
@@ -27925,7 +27935,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 34,
+          "line": 46,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.FamilyB01Q10"
         },
         {
@@ -27987,7 +27997,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 34,
+          "line": 46,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.FamilyB01Q7"
         },
         {
@@ -28128,7 +28138,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 30,
+          "line": 42,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.FamilyV1Vacuum"
         },
         {
@@ -28368,7 +28378,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 38,
+          "line": 50,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.GetMapRequest"
         },
         {
@@ -28549,7 +28559,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 207,
+          "line": 219,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.HomeDataV1"
         }
       ]
@@ -28628,7 +28638,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 264,
+          "line": 276,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.HomeRoomsRequest"
         },
         {
@@ -29572,37 +29582,27 @@
       "productionUses": [
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 43,
+          "line": 55,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 47,
+          "line": 59,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 109,
+          "line": 121,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 131,
+          "line": 143,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 145,
-          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
-        },
-        {
-          "file": "pkg/roborock/map_rooms.go",
-          "line": 147,
-          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
-        },
-        {
-          "file": "pkg/roborock/map_rooms.go",
-          "line": 152,
+          "line": 157,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
@@ -29612,27 +29612,37 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 170,
+          "line": 164,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 181,
+          "line": 171,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 187,
+          "line": 182,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 201,
+          "line": 193,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 239,
+          "line": 199,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 213,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 251,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomMapping"
         }
       ]
@@ -29667,78 +29677,93 @@
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
-          "file": "pkg/roborock/map_rooms.go",
-          "line": 21,
+          "file": "pkg/roborock/interface.go",
+          "line": 79,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 27,
+          "line": 22,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 35,
+          "line": 29,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 40,
+          "line": 33,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 43,
+          "line": 39,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 73,
+          "line": 47,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 76,
+          "line": 52,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 81,
+          "line": 55,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 91,
+          "line": 85,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 107,
+          "line": 88,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 109,
+          "line": 93,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 116,
+          "line": 103,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 125,
+          "line": 119,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 131,
+          "line": 121,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 136,
+          "line": 128,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 137,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 143,
+          "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
+        },
+        {
+          "file": "pkg/roborock/map_rooms.go",
+          "line": 148,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.MapRoomsResult"
         }
       ]
@@ -30019,7 +30044,7 @@
       "productionUses": [
         {
           "file": "pkg/roborock/interface.go",
-          "line": 79,
+          "line": 80,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.NameSegmentsRequest"
         },
         {
@@ -30438,7 +30463,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 249,
+          "line": 261,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.RoomsResult"
         },
         {
@@ -30494,7 +30519,7 @@
         },
         {
           "file": "pkg/roborock/interface.go",
-          "line": 80,
+          "line": 81,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.SelectMapRequest"
         },
         {
@@ -30753,7 +30778,7 @@
         },
         {
           "file": "pkg/roborock/map_rooms.go",
-          "line": 261,
+          "line": 273,
           "symbol": "github.com/portpowered/go-roborock/pkg/roborock.SharedDeviceRoomsRequest"
         },
         {
@@ -47601,7 +47626,7 @@
     {
       "site": {
         "file": "pkg/roborock/map_rooms.go",
-        "line": 114,
+        "line": 126,
         "symbol": "encoding/json.Unmarshal"
       },
       "argumentTypes": [
@@ -47612,7 +47637,7 @@
     {
       "site": {
         "file": "pkg/roborock/map_rooms.go",
-        "line": 157,
+        "line": 169,
         "symbol": "encoding/json.Unmarshal"
       },
       "argumentTypes": [
@@ -47623,7 +47648,7 @@
     {
       "site": {
         "file": "pkg/roborock/map_rooms.go",
-        "line": 164,
+        "line": 176,
         "symbol": "encoding/json.Unmarshal"
       },
       "argumentTypes": [
@@ -47634,7 +47659,7 @@
     {
       "site": {
         "file": "pkg/roborock/map_rooms.go",
-        "line": 168,
+        "line": 180,
         "symbol": "encoding/json.Unmarshal"
       },
       "argumentTypes": [
@@ -47645,7 +47670,7 @@
     {
       "site": {
         "file": "pkg/roborock/map_rooms.go",
-        "line": 193,
+        "line": 205,
         "symbol": "encoding/json.Unmarshal"
       },
       "argumentTypes": [

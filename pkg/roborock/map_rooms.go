@@ -18,7 +18,19 @@ const (
 )
 
 // GetRooms returns cleaning segment IDs and any reported names. Unknown names remain absent.
+// On V1 robots the names come from two account REST reads after the device mapping.
 func (s *DeviceSession) GetRooms(ctx context.Context, _ EmptyRequest) (MapRoomsResult, error) {
+	return s.rooms(ctx, true)
+}
+
+// GetRoomMapping returns cleaning segment IDs with their cloud room and robot tag IDs from the
+// device alone. It skips the account REST reads GetRooms makes for V1 display names, so V1 names
+// stay absent; B01 names still come from the map. Use it when only the IDs are needed.
+func (s *DeviceSession) GetRoomMapping(ctx context.Context, _ EmptyRequest) (MapRoomsResult, error) {
+	return s.rooms(ctx, false)
+}
+
+func (s *DeviceSession) rooms(ctx context.Context, named bool) (MapRoomsResult, error) {
 	ctx, finish := s.operationContext(ctx)
 	defer finish()
 
@@ -28,7 +40,7 @@ func (s *DeviceSession) GetRooms(ctx context.Context, _ EmptyRequest) (MapRoomsR
 	}
 
 	if s.deviceFamily() == FamilyV1Vacuum {
-		return s.v1Rooms(ctx)
+		return s.v1Rooms(ctx, named)
 	}
 
 	if s.deviceFamily() != FamilyB01Q7 && s.deviceFamily() != FamilyB01Q10 {
@@ -70,7 +82,7 @@ func (s *DeviceSession) operationContext(ctx context.Context) (context.Context, 
 	return bound, func() { stop(); cancel() }
 }
 
-func (s *DeviceSession) v1Rooms(ctx context.Context) (MapRoomsResult, error) {
+func (s *DeviceSession) v1Rooms(ctx context.Context, named bool) (MapRoomsResult, error) {
 	raw, err := s.callV1(ctx, dependencymodels.RPCMethod(protocol.RPCGetRoomMapping), dependencymodels.NoParameters{})
 	if err != nil {
 		return MapRoomsResult{}, err
@@ -81,7 +93,7 @@ func (s *DeviceSession) v1Rooms(ctx context.Context) (MapRoomsResult, error) {
 		return MapRoomsResult{}, err
 	}
 
-	if s.client == nil {
+	if !named || s.client == nil {
 		return result, nil
 	}
 

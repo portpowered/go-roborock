@@ -224,6 +224,56 @@ func (w waitingRoomHTTP) Do(request *http.Request) (*http.Response, error) {
 	return nil, operationError("synthetic", request.Context().Err())
 }
 
+// refusingHTTP records any account REST request; GetRoomMapping must make none.
+type refusingHTTP struct{ requests chan<- string }
+
+var errUnexpectedREST = errors.New("unexpected account REST request")
+
+func (r refusingHTTP) Do(request *http.Request) (*http.Response, error) {
+	r.requests <- request.URL.Path
+
+	return nil, operationError(fixtureSynthetic, errUnexpectedREST)
+}
+
+func TestGetRoomMappingReadsOnlyTheDevice(t *testing.T) {
+	t.Parallel()
+
+	requests := make(chan string, 4)
+
+	client, err := NewClient(WithHTTPClient(refusingHTTP{requests: requests}))
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	session := operationSession(t, rpcExchange{method: fixtureRoomMappingMethod, params: `[]`,
+		response: `[[16,"1001",6],[17,"1002"]]`, failure: nil})
+	session.client = client
+	session.auth.Token = fixtureSynthetic
+	session.auth.ClientID = fixtureSynthetic
+	session.auth.BaseURL = "https://example.test"
+
+	rooms, err := session.GetRoomMapping(t.Context(), EmptyRequest{})
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	first, second, tag := "1001", "1002", int64(6)
+
+	want := MapRoomsResult{Rooms: []MapRoomMapping{
+		{SegmentID: 16, IoTID: &first, Name: nil, RobotTagID: &tag},
+		{SegmentID: 17, IoTID: &second, Name: nil, RobotTagID: nil},
+	}}
+	if !reflect.DeepEqual(rooms, want) {
+		t.Fatalf("rooms: %+v", rooms)
+	}
+
+	select {
+	case path := <-requests:
+		t.Fatalf("room mapping made an account REST request to %s", path)
+	default:
+	}
+}
+
 func TestRoomLookupEndsWithSession(t *testing.T) {
 	t.Parallel()
 
@@ -270,6 +320,8 @@ func TestRoomLookupEndsWithSession(t *testing.T) {
 		t.Fatalf("capabilities after close: %v", err)
 	}
 }
+
+const fixtureSynthetic = "synthetic"
 
 const (
 	fixtureAcknowledgement   = `["ok"]`
