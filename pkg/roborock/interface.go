@@ -76,6 +76,7 @@ type MapOperations interface {
 	GetMapTrace(ctx context.Context, request EmptyRequest) (MapSnapshot, error)
 	ListMaps(ctx context.Context, request EmptyRequest) (ListMapsResult, error)
 	GetRooms(ctx context.Context, request EmptyRequest) (MapRoomsResult, error)
+	GetRoomMapping(ctx context.Context, request EmptyRequest) (MapRoomsResult, error)
 	NameSegments(ctx context.Context, request NameSegmentsRequest) (CommandAcknowledgement, error)
 	SelectMap(ctx context.Context, request SelectMapRequest) (CommandAcknowledgement, error)
 	GetCapabilities(ctx context.Context, request EmptyRequest) (DeviceCapabilities, error)
